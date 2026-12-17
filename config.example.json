@@ -1,0 +1,42 @@
+{
+  "_comment": "moshuo-video-publish 配置模板。复制为 config.json 后按需修改；所有路径支持 ~ 与 ${ENV}。未写的字段走默认值：profileDir=~/.moshuo-video-publish/profiles/<平台>，stateFile=~/.moshuo-video-publish/state.json。",
+  "headless": false,
+  "chromePath": "",
+  "proxyServer": "",
+  "platformIntervalSeconds": "60-180",
+  "videoIntervalSeconds": 20,
+  "continueOnError": true,
+  "platforms": {
+    "douyin": {
+      "enabled": true,
+      "dailyLimit": 5,
+      "maxAttemptsPerDay": 4,
+      "declaration": "内容由AI生成",
+      "requireDeclaration": true,
+      "collectionName": "",
+      "requireCollection": false,
+      "limits": { "maxTitleLength": 30, "maxDescLength": 1000, "maxTags": 5 }
+    },
+    "channels": {
+      "enabled": true,
+      "dailyLimit": 3,
+      "maxAttemptsPerDay": 4,
+      "declaration": "含AI生成内容",
+      "requireDeclaration": true,
+      "collectionName": "",
+      "requireCollection": false,
+      "limits": { "maxTitleLength": 30, "maxDescLength": 1000, "maxTags": 10, "minShortTitle": 7, "maxShortTitle": 15 }
+    },
+    "bili": {
+      "enabled": true,
+      "dailyLimit": 5,
+      "maxAttemptsPerDay": 4,
+      "declaration": "含AI生成内容",
+      "requireDeclaration": true,
+      "collectionName": "",
+      "requireCollection": false,
+      "descFooter": "本片配音为合成语音，画面为程序生成，已按平台要求标注「含AI生成内容」。",
+      "limits": { "maxTitleLength": 80, "maxDescLength": 2000, "maxTags": 10 }
+    }
+  }
+}

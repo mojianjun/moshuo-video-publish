@@ -1,0 +1,13 @@
+# 本机配置（含本机路径与 Profile 位置），只提交模板 config.example.json
+config.json
+
+# 依赖与运行产物
+node_modules/
+artifacts/
+*.lock
+*.log
+*.tmp
+
+# 系统
+.DS_Store
+Thumbs.db

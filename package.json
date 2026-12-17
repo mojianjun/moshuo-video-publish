@@ -1,0 +1,18 @@
+{
+  "name": "moshuo-video-publish",
+  "version": "1.0.0",
+  "private": true,
+  "description": "莫说科技视频多平台发布：一条视频同时发布到抖音、视频号、B站",
+  "main": "cli.js",
+  "scripts": {
+    "login": "node cli.js login",
+    "check": "node cli.js check",
+    "plan": "node cli.js plan",
+    "publish": "node cli.js publish",
+    "status": "node cli.js status",
+    "test": "node --test test/core.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
